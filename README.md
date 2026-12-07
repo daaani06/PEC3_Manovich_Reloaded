@@ -5,7 +5,7 @@
 **Autor:** Daniel Aparicio Martin  
 **Estudios:** Grado multimedia, UOC  
 **Asignatura:** Cultura digital 26-27 · PEC 3  
-**Fecha:** diciembre de 2026
+**Fecha:** Diciembre de 2026
 
 
 ## Índice
@@ -21,17 +21,55 @@
 
 Este repositorio es un ejercicio de ficción teórica: imagina que Lev Manovich preparase una segunda edición de *El software toma el mando* (2013) y quisiera añadir dos casos de hibridación posteriores al libro. Para decidir qué es y qué no es un híbrido uso el criterio del propio Manovich.
 
-En su análisis, una vez que las técnicas de los medios se traducen a software, empiezan a convivir en un entorno compartido, a interaccionar, a mutar y a generar híbridos (Manovich, 2013, cap. 3). Eso lo diferencia del multimedia, donde los contenidos de cada medio aparecen uno junto a otro. En la hibridación se combinan además técnicas, métodos de trabajo y formas de representación, lo que Manovich llama *remezclabilidad profunda* (Manovich, 2013, cap. 5), y el resultado no se reduce a la suma de sus partes.
+En su análisis, una vez que las técnicas de los medios se traducen a software, empiezan a convivir en un entorno compartido, a interaccionar, a mutar y a generar híbridos (Manovich, 2013). Eso lo diferencia del multimedia, donde los contenidos de cada medio aparecen uno junto a otro. En la hibridación se combinan además técnicas, métodos de trabajo y formas de representación, lo que Manovich llama *remezclabilidad profunda* (Manovich, 2013), y el resultado no es solo la suma de sus partes.
 
 Con esa vara analizo dos casos: **Figma**, donde el dibujo, la maquetación, el prototipado y el código comparten un mismo espacio de trabajo, y **TikTok**, donde el vídeo, el sonido y los efectos se remezclan mediante técnicas de edición aplicadas a las obras de otras personas. En cada caso me pregunto si hay hibridación real o solo multimedia.
 
+### Cómo reconocer una hibridación
+
+| Concepto | Qué ocurre | Cómo reconocerlo |
+|---|---|---|
+| **Remediación** | Un medio nuevo representa a uno anterior | Un medio se apropia de las técnicas, formas o significación social de otro para rivalizar con él o redefinirse (Bolter y Grusin, 2000) |
+| **Multimedia** | Varios medios conviven en un mismo espacio | Cada contenido aparece *uno junto a otro* sin condicionar a los demás (Manovich, 2013) |
+| **Hibridación** | Las técnicas y formas de representación de distintos medios se fusionan en un entorno de software | Las técnicas interactúan y el resultado no se reduce a la suma de las partes (Manovich, 2013) |
+
+### Guía de análisis
+
+En cada caso respondo a estas preguntas, que salen del propio Manovich: ¿qué estrategia de hibridación observo?, ¿ofrece una nueva forma de representar o solo nuevas maneras de interactuar?, ¿qué técnicas específicas e independientes del medio aparecen?, ¿se crea un lenguaje o una plataforma nueva?, ¿es una evolución o una remezcla de medios? y, sobre todo, ¿es hibridación o solo multimedia?
+
 ## Caso 1: Figma
 
-*(En redacción: unas 500 palabras.)*
+**En una frase:** un espacio de trabajo en el navegador donde se dibuja, se maqueta, se prototipa y se prepara el código de una interfaz, todo sobre el mismo archivo y entre varias personas a la vez.
+
+img/figma.png
+
+### Cómo funciona y qué medios incorpora
+
+Figma nació como herramienta de diseño de producto, pero ha ido incorporando ilustración vectorial (Figma Draw), construcción de sitios web (Figma Sites) y generación de código a partir de descripciones o de diseños (Figma Make), según anunció la compañía en su conferencia Config de 2025 ([Figma, 2025](https://www.figma.com/blog/config-2025-press-release/)). En 2023 presentó el Dev Mode, que permite que diseñadores y desarrolladores trabajen sobre el mismo archivo con interfaces distintas y obtengan fragmentos de código CSS, iOS y Android, junto con las variables y el prototipado avanzado ([Trueman, 2023](https://www.computerworld.com/article/1629640/figma-offers-new-mode-for-developers-adds-variables-prototyping-features.html)). Según la propia empresa, más de un tercio de sus usuarios semanales se identifican como desarrolladores (Trueman, 2023).
+
+### Qué tipo de hibridación observo (según Manovich)
+
+Manovich clasifica los híbridos según cómo se combinan los medios (técnicas de interfaz, tipos de medios, un medio como interfaz o envoltorio de otro) y según lo que aportan: nuevas formas de representación, nuevas maneras de interactuar con formatos existentes, o ambas cosas a la vez, que es lo menos común (2013, cap. 3). Figma combina sobre todo **técnicas de interfaz** de ámbitos distintos (dibujo, maquetación, prototipado y programación) y ofrece **nuevas maneras de trabajar con un formato que ya existía**, el diseño de interfaces. Podría defenderse que además define una representación híbrida, el archivo que es a la vez dibujo, prototipo y especificación de código, es decir, nuevas herramientas y nuevo formato al mismo tiempo. Veo tres señales:
+
+1. **Parámetros: la lógica de la programación dentro del diseño.** Manovich explica que los principios de la programación, como el uso de parámetros, se proyectan sobre la interfaz y moldean cómo trabajamos con los medios (2013, cap. 4). Las *variables* de Figma son valores que cambian según el contexto: se puede pasar un diseño de modo claro a oscuro cambiando un conjunto de variables en lugar de tocar cada elemento (Trueman, 2023). Es la «forma variable» que Manovich observa en After Effects (2013, cap. 5), aplicada al diseño de interfaces.
+2. **Maquetación web dentro del dibujo.** Con *auto layout*, un elemento diseñado se comporta según reglas de maquetación adaptable, y Figma ha ampliado esa herramienta para crear diseños responsivos y, con Grid, ajustar la disposición en tiempo real ([Trueman, 2023](https://www.computerworld.com/article/1629640/figma-offers-new-mode-for-developers-adds-variables-prototyping-features.html); [Analytics India Magazine, 2025](https://analyticsindiamag.com/ai-news-updates/figma-finally-enters-the-vibe-coding-race)). El dibujo toma prestado el comportamiento de la web.
+3. **El flujo de trabajo, dentro de la herramienta.** Manovich dedica un apartado a *importar/exportar*, la conectividad entre aplicaciones que sostiene el diseño contemporáneo (2013, cap. 5). Figma la lleva al interior de la propia herramienta: el Dev Mode, la conexión con GitHub o Jira y el paso de un diseño a código con Figma Make difuminan el límite entre diseñar y programar (Trueman, 2023; Figma, 2025).
+
+### Técnicas específicas e independientes del medio
+
+Las herramientas de dibujo vectorial son **técnicas específicas**: solo funcionan con ese tipo de datos. En cambio, copiar y pegar, buscar o el control de visualización son **técnicas independientes del medio**, válidas para cualquier elemento, y es sobre ellas donde, según Manovich, se apoya la hibridación (2013; Adell, 2024). Los enlaces entre pantallas de un prototipo funcionan, en mi interpretación, como los hipervínculos que Manovich cita entre esas técnicas.
+
+### ¿Nuevo lenguaje, plataforma o evolución?
+
+Más que una evolución de un programa de ilustración, veo una remezcla de técnicas de varios medios. Crea un lenguaje compartido entre diseño y desarrollo: los *design tokens*, valores únicos de referencia, como un color o un tamaño, que ambos equipos aplican de forma coherente (Trueman, 2023). Y se comporta como una plataforma, porque ya no solo sirve para diseñar, sino también para publicar sitios web y generar código (Figma, 2025).
+
+### ¿Hibridación o multimedia?
+
+Si Figma solo reuniera un editor de dibujo, un visor de prototipos y un editor de código, sería multimedia, herramientas una junto a otra. Lo que lo vuelve híbrido es que las técnicas se mezclan y se condicionan entre sí, un parámetro cambia el dibujo, el dibujo se comporta como maquetación web y el diseño se convierte en código, todo ello editable de forma colaborativa. No se integran medios, se fusionan técnicas.
 
 ## Caso 2: TikTok
 
-*(En redacción: unas 500 palabras.)*
+*(En redacción.)*
 
 ## Reflexión final
 
@@ -42,13 +80,17 @@ Con esa vara analizo dos casos: **Figma**, donde el dibujo, la maquetación, el 
 - Manovich, L. (2013). *El software toma el mando*. Editorial UOC.
 - Adell, F. (2024). *Remediación, multimedia e hibridación de los medios* y *«Técnicas de software», o cómo entender (hoy) el software*. Recursos de aprendizaje de Cultura digital, UOC.
 - Gea, M. (2022). *Herramientas y metodología crowdsourcing para la participación y creación colectiva de conocimiento abierto*. Repositorio en GitHub: [mgea/CCpapers](https://github.com/mgea/CCpapers/tree/main/MetodologiaCrowdsourcing).
+- Analytics India Magazine (2025). *Figma finally enters the vibe coding race*. [Enlace](https://analyticsindiamag.com/ai-news-updates/figma-finally-enters-the-vibe-coding-race).
+- Figma (2025, 7 de mayo). *Config 2025 launches deepen Figma's design capabilities as its platform expands* [Nota de prensa]. [Enlace](https://www.figma.com/blog/config-2025-press-release/).
+- Trueman, C. (2023, 21 de junio). *Figma offers new mode for developers, adds variables, prototyping features*. Computerworld. [Enlace](https://www.computerworld.com/article/1629640/figma-offers-new-mode-for-developers-adds-variables-prototyping-features.html).
 - McMillan, R. (2012). *Lord of the Files: How GitHub Tamed Free Software (And More)*. Wired.
 - Plantilla de partida: [mgea/PEC3_Manovich_Reloaded](https://github.com/mgea/PEC3_Manovich_Reloaded) (Gea, M.), con licencia CC BY-SA 4.0. Las aportaciones propias de este repositorio son el planteamiento, el análisis de los dos casos y la reflexión final.
 
 ## Declaración de uso de IA
 
-He utilizado un asistente de IA (Claude) para organizar la estructura del ensayo y revisar borradores.
+He utilizado un asistente de IA (ChatGPT) para organizar la estructura del ensayo y revisar borradores.
 
 ## Licencia
 
-El texto de este ensayo se publica bajo licencia [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El archivo `LICENSE` (MIT) procede de la plantilla original de Miguel Gea. Las imágenes y capturas de terceros conservan sus propios derechos 
+El texto de este ensayo se publica bajo licencia [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El archivo `LICENSE` (MIT) procede de la plantilla original de Miguel Gea. Las imágenes y capturas de terceros conservan sus propios derechos y se citan con su procedencia.
+
