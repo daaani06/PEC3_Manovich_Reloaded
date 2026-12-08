@@ -69,7 +69,34 @@ Si Figma solo reuniera un editor de dibujo, un visor de prototipos y un editor d
 
 ## Caso 2: TikTok
 
-*(En redacción.)*
+**En una frase:** una plataforma de vídeo corto vertical donde se graba, se edita con música, texto y efectos de realidad aumentada y se remezclan los vídeos de otras personas, mientras un algoritmo decide qué ve cada usuario.
+
+captura propia
+
+### Cómo funciona y qué medios incorpora
+
+TikTok reúne vídeo, sonido, texto superpuesto y efectos de realidad aumentada en una aplicación de móvil. Con *Stitch*, un usuario puede recortar hasta cinco segundos de otro vídeo e integrarlos en el suyo para reinterpretarlos y ampliarlos, y el nuevo vídeo atribuye al creador original con un enlace al clip ([TikTok, 2020a](https://newsroom.tiktok.com/en-us/new-on-tiktok-introducing-stitch)). Los efectos tampoco los crea solo la empresa, desde 2022 cualquier creador, diseñador o desarrollador puede construir efectos con Effect House ([TikTok, 2022](https://newsroom.tiktok.com/en-us/effect-house)), con técnicas como segmentación, máscaras faciales o seguimiento de la cabeza ([TechCrunch, 2022](https://techcrunch.com/2022/04/28/camera-iq-launches-support-for-ar-effects-within-tiktoks-effect-house-platform/amp/)). Y todo se ordena en el feed «Para ti», que se construye a partir de las interacciones del usuario, la información de cada vídeo (descripciones, sonidos, hashtags) y los ajustes del dispositivo, ponderados según su valor ([TikTok, 2020b](https://newsroom.tiktok.com/en-us/how-tiktok-recommends-videos-for-you)).
+
+### Qué tipo de hibridación observo (según Manovich)
+
+TikTok combina **tipos de medios** (vídeo, audio, texto y realidad aumentada) y ofrece sobre todo **nuevas maneras de interactuar con un formato que ya existía**, el vídeo, que ahora puede contener a otro vídeo (Manovich, 2013). Veo tres señales:
+
+1. **La remezcla convertida en técnica.** Manovich señala que técnicas independientes del medio como cortar y pegar pueden aplicarse a la obra de cualquiera, y que acceder a fragmentos de obras ajenas es la base de la principal estética de nuestra época, la remezcla (2013). Stitch hace de eso un botón dentro de la plataforma, con la obra original enlazada a la nueva (TikTok, 2020a).
+2. **Modularidad y variabilidad.** Cada vídeo se compone de piezas reutilizables, como el sonido, el efecto o la escena ajena, y el feed es distinto para cada usuario según sus interacciones (TikTok, 2020b). Es la variabilidad que Manovich vincula con una lógica de adaptación al individuo y no de copias idénticas para todos.
+3. **El acceso, automatizado.** El sistema ordena los vídeos según la probabilidad de interés del usuario y los entrega a cada «Para ti» (TikTok, 2020b). Es la automatización del acceso que Manovich describe cuando el problema deja de ser crear contenido y pasa a ser encontrarlo.
+
+### Técnicas específicas e independientes del medio
+
+Los efectos de cara o de segmentación son **técnicas específicas**: solo funcionan sobre imagen en movimiento. Cortar y pegar (Stitch) y ordenar (el ranking del feed) son **técnicas independientes del medio**, que funcionan con cualquier dato, y Manovich incluye entre ellas el ordenar, el buscar y los métodos de análisis de datos (Adell, 2024).
+
+### ¿Nuevo lenguaje, plataforma o evolución?
+
+Más que una evolución del vídeo, veo una remezcla de medios. En su aspecto visual, en mi lectura de la estética de la hibridez de Manovich, conviven en un mismo cuadro imagen grabada, texto, pegatinas y efectos, algo parecido al lenguaje de los gráficos en movimiento. No es una plataforma de hardware como el móvil, pero funciona como plataforma de creación y distribución, con su propio ecosistema de creadores de efectos (TikTok, 2022).
+
+### ¿Hibridación o multimedia?
+
+Es el caso más discutible. Si TikTok fuera solo vídeo con música y texto, sería multimedia, y buena parte de lo que circula es remezcla de *contenidos*, como memes o retos, y no de técnicas. Lo que inclina la balanza hacia la hibridación es que las técnicas se condicionan entre sí en el mismo entorno, ya que cortar y pegar es una función nativa, los efectos los construye la comunidad con una herramienta propia y un algoritmo de ordenación hace que el feed forme parte del medio. Mi conclusión es matizada, ya que TikTok es una **remezcla profunda** en sus técnicas, aunque no todo lo que ocurre en la plataforma lo sea.
+
 
 ## Reflexión final
 
