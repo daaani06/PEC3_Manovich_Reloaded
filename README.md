@@ -41,7 +41,7 @@ En cada caso respondo a estas preguntas, que salen del propio Manovich: ¿qué e
 
 **En una frase:** un espacio de trabajo en el navegador donde se dibuja, se maqueta, se prototipa y se prepara el código de una interfaz, todo sobre el mismo archivo y entre varias personas a la vez.
 
-<img src="figma.png" width="500">
+![Figma](figma.png)
 
 ### Cómo funciona y qué medios incorpora
 
@@ -71,7 +71,7 @@ Si Figma solo reuniera un editor de dibujo, un visor de prototipos y un editor d
 
 **En una frase:** una plataforma de vídeo corto vertical donde se graba, se edita con música, texto y efectos de realidad aumentada y se remezclan los vídeos de otras personas, mientras un algoritmo decide qué ve cada usuario.
 
-![TikTok](tiktok.png)
+<img src="tiktok.png" width="300" height="400">
 
 ### Cómo funciona y qué medios incorpora
 
