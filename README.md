@@ -71,7 +71,7 @@ Si Figma solo reuniera un editor de dibujo, un visor de prototipos y un editor d
 
 **En una frase:** una plataforma de vídeo corto vertical donde se graba, se edita con música, texto y efectos de realidad aumentada y se remezclan los vídeos de otras personas, mientras un algoritmo decide qué ve cada usuario.
 
-<img src="tiktok.png" width="300" height="400">
+<img src="tiktok.png" width="300" height="500">
 
 ### Cómo funciona y qué medios incorpora
 
