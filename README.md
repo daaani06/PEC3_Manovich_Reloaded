@@ -71,8 +71,9 @@ Si Figma solo reuniera un editor de dibujo, un visor de prototipos y un editor d
 
 **En una frase:** una plataforma de vídeo corto vertical donde se graba, se edita con música, texto y efectos de realidad aumentada y se remezclan los vídeos de otras personas, mientras un algoritmo decide qué ve cada usuario.
 
+<p align="center">
 <img src="tiktok.png" width="300" height="500">
-
+</p>
 ### Cómo funciona y qué medios incorpora
 
 TikTok reúne vídeo, sonido, texto superpuesto y efectos de realidad aumentada en una aplicación de móvil. Con *Stitch*, un usuario puede recortar hasta cinco segundos de otro vídeo e integrarlos en el suyo para reinterpretarlos y ampliarlos, y el nuevo vídeo atribuye al creador original con un enlace al clip ([TikTok, 2020a](https://newsroom.tiktok.com/en-us/new-on-tiktok-introducing-stitch)).Al probar Stitch en la aplicación se ve que no consiste en pegar un clip ajeno sin más: primero hay que decidir qué fragmento de la obra original se reutiliza (hasta cinco segundos) y después se graba la respuesta propia, de modo que el resultado se lee como un único vídeo en el que conviven dos voces. Los efectos tampoco los crea solo la empresa, desde 2022 cualquier creador, diseñador o desarrollador puede construir efectos con Effect House ([TikTok, 2022](https://newsroom.tiktok.com/en-us/effect-house)), con técnicas como segmentación, máscaras faciales o seguimiento de la cabeza ([TechCrunch, 2022](https://techcrunch.com/2022/04/28/camera-iq-launches-support-for-ar-effects-within-tiktoks-effect-house-platform/amp/)). Y todo se ordena en el feed «Para ti», que se construye a partir de las interacciones del usuario, la información de cada vídeo (descripciones, sonidos, hashtags) y los ajustes del dispositivo, ponderados según su valor ([TikTok, 2020b](https://newsroom.tiktok.com/en-us/how-tiktok-recommends-videos-for-you)).
