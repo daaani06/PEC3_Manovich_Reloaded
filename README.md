@@ -41,7 +41,7 @@ En cada caso respondo a estas preguntas, que salen del propio Manovich: ¿qué e
 
 **En una frase:** un espacio de trabajo en el navegador donde se dibuja, se maqueta, se prototipa y se prepara el código de una interfaz, todo sobre el mismo archivo y entre varias personas a la vez.
 
-<img src="figma.png" height="400">
+<img src="figma.png" width="500">
 
 ### Cómo funciona y qué medios incorpora
 
