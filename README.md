@@ -116,13 +116,13 @@ El propio repositorio funciona como un pequeño híbrido, texto plano en Markdow
 
 ## Referencias
 
-- Adell, F. (2024). *Remediación, multimedia e hibridación de los medios* y *«Técnicas de software», o cómo entender (hoy) el software*. Recursos de aprendizaje de Cultura digital, UOC.
+- Adell, F. (2024). *Remediación, multimedia e hibridación de los medios* y *«Técnicas de software», o cómo entender (hoy) el software*.
 - Analytics India Magazine (2025). *Figma finally enters the vibe coding race*. [Enlace](https://analyticsindiamag.com/ai-news-updates/figma-finally-enters-the-vibe-coding-race).
-- Bolter, J. D. y Grusin, R. (2000). *Remediation: Understanding New Media*. MIT Press.
+- Bolter, J. D. y Grusin, R. (2000). *Remediation: Understanding New Media*.
 - Figma (2025, 7 de mayo). *Config 2025 launches deepen Figma's design capabilities as its platform expands* [Nota de prensa]. [Enlace](https://www.figma.com/blog/config-2025-press-release/).
 - Gea, M. (2022). *Herramientas y metodología crowdsourcing para la participación y creación colectiva de conocimiento abierto*. Repositorio en GitHub: [mgea/CCpapers](https://github.com/mgea/CCpapers/tree/main/MetodologiaCrowdsourcing).
-- Manovich, L. (2001). *The Language of New Media*. MIT Press. Cito la edición en español: *El lenguaje de los nuevos medios de comunicación*. Barcelona: Paidós, 2005. Capítulo 1, pp. 63-109.
-- Manovich, L. (2013). *El software toma el mando*. Barcelona: Editorial UOC.
+- Manovich, L. (2001). *The Language of New Media*. MIT Press. *El lenguaje de los nuevos medios de comunicación*.
+- Manovich, L. (2013). *El software toma el mando*. 
 - McMillan, R. (2012). *Lord of the Files: How GitHub Tamed Free Software (And More)*. Wired. [Enlace](https://github.com/WiredEnterprise/Lord-of-the-Files).
 - TechCrunch (2022, 28 de abril). *Camera IQ launches support for AR effects within TikTok's Effect House platform*. [Enlace](https://techcrunch.com/2022/04/28/camera-iq-launches-support-for-ar-effects-within-tiktoks-effect-house-platform/amp/).
 - TikTok (2020a, 3 de septiembre). *New on TikTok: Introducing Stitch*. TikTok Newsroom. [Enlace](https://newsroom.tiktok.com/en-us/new-on-tiktok-introducing-stitch).
